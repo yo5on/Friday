@@ -1,10 +1,13 @@
 <div align="center">
-<samp><b>Friday</b></samp>
+<samp><b>FRIDAY</b></samp>
+
+<samp>python · kotlin · android · windows · voice assistant</samp>
+
 </div>
 
 ---
 
-<samp>**Friday** is a local-first, voice-driven personal assistant that connects an Android phone to a Windows laptop. The phone provides the interface, microphone, speaker, wake-word detection and phone-side controls; the laptop runs the Python Core, speech processing, tools and persistent data.</samp>
+<div align="center"><samp>**Friday** is a local-first, voice-driven personal assistant that connects an Android phone to a Windows laptop. The phone provides the interface, microphone, speaker, wake-word detection and phone-side controls; the laptop runs the Python Core, speech processing, tools and persistent data.</samp></div>
 
 > **Project status:** Friday is a working MVP. Commands are handled by a deterministic rule-based router; there is no language model in the current Core. See [docs/RUNNING.md](docs/RUNNING.md) for measured behaviour and known limitations.
 
